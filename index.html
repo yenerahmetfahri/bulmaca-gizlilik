@@ -43,7 +43,7 @@
 <strong>Kısaca:</strong> Uygulamayı ilk açtığınızda sizin için otomatik bir <strong>misafir hesabı</strong> oluşturulur;
 isterseniz Google (iPhone'da Apple da) hesabınızı bağlarsınız. Oyun ilerlemeniz, jetonlarınız ve kelime defteriniz hem
 telefonunuzda hem de hesabınıza bağlı olarak Google Firebase sunucularında (Almanya) ve Avrupa Birliği'ndeki (Finlandiya) kendi sunucumuzda saklanır; böylece telefon
-değiştirseniz de kaybolmaz. Uygulamayı geliştirmek için anonim kullanım istatistikleri ve çökme raporları toplarız.
+değiştirseniz de kaybolmaz. Uygulamayı geliştirmek için anonim kullanım istatistikleri ve çökme raporları toplarız; kullanım istatistikleri reklam performansını ölçmek için reklam ortağımız Unity ile de paylaşılır.
 Uygulama reklamlarla ücretsizdir (Google AdMob); isteğe bağlı jeton ve reklamsız satın alımları iPhone'da Apple, Android'de Google Play üzerinden yapılır. Hesabınızı ve bütün verilerinizi uygulama içinden istediğiniz an
 silebilirsiniz.
 </div>
@@ -102,8 +102,11 @@ mikrofon gibi verilere erişilmez.</p>
 <ul>
   <li><strong>Google Analytics for Firebase:</strong> Uygulamanın nasıl kullanıldığını anlamak ve geliştirmek için
   uygulama içi olaylar (ör. bulmaca başladı / bitti, süre, kullanılan yardım sayısı, reklam izlendi, kelime tekrarı),
-  uygulama örnek kimliği, cihaz modeli, işletim sistemi, dil, ülke gibi bilgiler toplanır. Bu veriler reklam
-  kişiselleştirmesi için kullanılmaz; Google Analytics'in saklama ayarına göre (varsayılan 2 ay) saklanır.</li>
+  uygulama örnek kimliği, cihaz modeli, işletim sistemi, dil, ülke gibi bilgiler toplanır. Bu veriler Google
+  Analytics'in saklama ayarına göre (varsayılan 2 ay) saklanır. Aynı kullanım verileri, reklam ortağımız
+  <strong>Unity Ads</strong>'in (Unity Technologies, ABD) reklam performansını ölçüp iyileştirebilmesi için Google
+  Analytics'ten dışa aktarılarak Unity ile de paylaşılır; Unity bu verileri kendi gizlilik politikasına göre işler:
+  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
   <li><strong>Firebase Crashlytics:</strong> Uygulama çökerse hata kaydı, cihaz modeli, işletim sistemi sürümü ve
   kurulum kimliği gönderilir; yalnızca hataları bulup düzeltmek için kullanılır ve 90 gün saklanır.</li>
   <li><strong>Meta uygulama olayları (Meta Platforms Ireland Ltd.):</strong> Facebook / Instagram'daki
@@ -168,7 +171,8 @@ yasal yükümlülüklerin (vergi, muhasebe) gerektirdiği süre boyunca saklanı
 <ul>
   <li>Hesap ve oyun verilerinin saklanıp cihazlar arasında taşınması ve satın alımların doğrulanması, kullandığınız hizmetin sunulması için
   <strong>sözleşmenin kurulması ve ifası</strong> (KVKK m. 5/2-c) sebebine dayanır.</li>
-  <li>Kullanım istatistikleri, çökme raporları, kişiselleştirilmemiş reklam gösterimi ve dolandırıcılığın önlenmesi,
+  <li>Kullanım istatistikleri (bunların reklam performansını ölçmek ve iyileştirmek için Unity ile paylaşılması
+  dahil), çökme raporları, kişiselleştirilmemiş reklam gösterimi ve dolandırıcılığın önlenmesi,
   hizmetin geliştirilmesi, güvenliği ve ücretsiz sürdürülmesi için <strong>meşru menfaat</strong> (KVKK m. 5/2-f)
   sebebine dayanır.</li>
   <li>Kişiselleştirilmiş reklam ve bildirimler <strong>açık rızanıza</strong> (KVKK m. 5/1) dayanır; rızanızı yukarıdaki
@@ -201,7 +205,8 @@ haklarınız da geçerlidir. Talepleriniz için <a href="mailto:yenerahmetfahri@
 adresine yazabilirsiniz; en geç 30 gün içinde yanıtlanır. Kişisel Verileri Koruma Kurulu'na şikâyet hakkınız saklıdır.</p>
 <h3>ABD eyaletlerinde yaşayanlar</h3>
 <p>Kaliforniya (CCPA/CPRA) ve benzer yasaları olan ABD eyaletlerinde, kişiselleştirilmiş reklam için Google'a
-veri iletilmesi yasal olarak kişisel bilginin “paylaşılması” ya da “satılması” sayılabilir. Bu paylaşımdan
+veri iletilmesi ve kullanım istatistiklerinin reklam performansı için Unity ile paylaşılması yasal olarak kişisel
+bilginin “paylaşılması” ya da “satılması” sayılabilir. Kişiselleştirilmiş reklam için yapılan paylaşımdan
 vazgeçmek için uygulamada <em>Ayarlar → Reklam gizlilik ayarları</em> bölümünü kullanabilirsiniz; bunun
 ardından yalnızca kişiselleştirilmemiş reklam gösterilir. Bu haklarınızı kullandığınız için size farklı davranılmaz.
 Kişisel bilgileri para karşılığında satmıyoruz ve hassas kişisel bilgi toplamıyoruz.</p>
@@ -228,7 +233,7 @@ erişebilir; bu erişim kuralları sunucu tarafında uygulanır.</p>
 <strong>In short:</strong> When you first open the App, a <strong>guest account</strong> is created for you automatically;
 you can optionally link your Google account (or Apple, on iPhone). Your game progress, coins and word notebook are stored on your
 phone and, tied to your account, on Google Firebase servers (Germany) and on our own server in the European Union (Finland), so nothing is lost if you change phones. We collect
-anonymous usage statistics and crash reports to improve the App. The App is free and supported by ads (Google AdMob); optional coin and no-ads purchases are made through Apple on iPhone and Google Play on Android. You
+anonymous usage statistics and crash reports to improve the App; usage statistics are also shared with our advertising partner Unity to measure ad performance. The App is free and supported by ads (Google AdMob); optional coin and no-ads purchases are made through Apple on iPhone and Google Play on Android. You
 can delete your account and all your data from within the App at any time.
 </div>
 
@@ -284,8 +289,11 @@ does not access photos, contacts or the microphone.</p>
 <ul>
   <li><strong>Google Analytics for Firebase:</strong> to understand and improve how the App is used, we collect in-app
   events (e.g. puzzle started / completed, time, number of hints, ad watched, word review), an app instance ID, device
-  model, OS, language and country. This data is not used for ad personalization and is kept according to Google
-  Analytics' retention setting (2 months by default).</li>
+  model, OS, language and country. This data is kept according to Google Analytics' retention setting (2 months by
+  default). The same usage data is also shared, by export from Google Analytics, with our advertising partner
+  <strong>Unity Ads</strong> (Unity Technologies, USA) so that it can measure and improve ad performance; Unity
+  processes it under its own privacy policy:
+  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
   <li><strong>Firebase Crashlytics:</strong> if the App crashes, a crash log, device model, OS version and an installation
   ID are sent, used only to find and fix bugs, and kept for 90 days.</li>
   <li><strong>Meta app events (Meta Platforms Ireland Ltd.):</strong> to measure how many installs our Facebook /
@@ -348,7 +356,8 @@ obligations (tax, accounting).</p>
 <ul>
   <li>Storing your account and game data, syncing it across devices and validating purchases is necessary to <strong>provide the service
   you use</strong> (contract).</li>
-  <li>Usage statistics, crash reports, non-personalized ads and fraud prevention rely on our <strong>legitimate
+  <li>Usage statistics (including sharing them with Unity to measure and improve ad performance), crash reports,
+  non-personalized ads and fraud prevention rely on our <strong>legitimate
   interest</strong> in improving, securing and keeping the App free.</li>
   <li>Personalized advertising and notifications rely on your <strong>consent</strong>, which you can withdraw using the
   settings above.</li>
@@ -378,7 +387,8 @@ complaint with a supervisory authority. For any request, email
 <a href="mailto:yenerahmetfahri@gmail.com">yenerahmetfahri@gmail.com</a>; we reply within 30 days.</p>
 <h3>U.S. state privacy rights</h3>
 <p>Under California law (CCPA/CPRA) and similar laws in other U.S. states, sharing data with Google for personalized
-advertising may be considered a “sale” or “sharing” of personal information. To opt out, use
+advertising, and sharing usage statistics with Unity for ad performance, may be considered a “sale” or “sharing” of
+personal information. To opt out of sharing for personalized advertising, use
 <em>Settings → Reklam gizlilik ayarları</em> (Ad privacy settings) in the App; only non-personalized ads will be shown
 afterwards. You will not be discriminated against for exercising these rights. We do not sell personal information for
 money and do not collect sensitive personal information.</p>
